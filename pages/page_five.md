@@ -1,0 +1,16 @@
+# Scams, AI and Security: Fake Danish Webshops
+## Role of AI in the field of scam shopping platforms
+AI makes it much easier for scammers to look like a real Danish shop. Even a few years ago, a convincing fake shop needed someone who could write good Danish, real product photos, and real customers to write reviews. Today, scammers use AI to create product images, Danish-language reviews, and whole websites copied from well-known Danish shops (Pensionist.dk, 2026). Since 2025, the Danish Consumer Ombudsman has also seen fake shops with AI-generated Danish reviews and profile pictures of customers who do not exist (Forbrugerombudsmanden, 2025). Claus Høegh Poulsen, head of fraud at Sparekassen Kronjylland, says that AI has made scammers "incredibly skilled" at imitating webshops (Pensionist.dk, 2026). 
+
+## The Measures We Can Take: 
+As we find that fake webshops reach Danish customers mainly through social media ads (Forbrugerombudsmanden, 2025), one solution can work here. Social media platforms can check that every company is real before they can advertise. They may ask for a valid company registration number and check it in the official register. In 2024, Denmark's then Minister for Digital Government, Marie Bjerre, suggested a related idea. She called for EU rules that make platforms responsible for reporting fraudulent ads (Euronews, 2024). If fewer fake shops could advertise, fewer people would see them and be scammed. But there are also some issues, like if we do this, then also small, honest businesses will face more paperwork, costs, and delays for advertisement. It will make it harder for new businesses to start. Also, another problem is that the platforms will get even more information about companies, which gives large technology companies even more power and data.
+
+Consumers can also protect themselves. The Danish Consumer Ombudsman advises people to be careful when almost everything in a shop is on sale or prices have strange amounts and to check the quality of the language on the website (Forbrugerombudsmanden, 2025). Shoppers can also check the company's CVR number and address on virk.dk and find out who owns a .dk website on punktum.dk. They should be careful with reviews that look too similar or too positive. If the product never arrives, they can contact their bank and ask for a chargeback to get their money back (Forbrugerombudsmanden, 2025).
+
+## References
+
+https://euronews.com/2024/04/11/danish-celebrities-report-meta-to-police-over-fraudulent-ads	
+
+Forbrugerombudsmanden. (2025, October 27). Forbrugere snydes stadig i stort omfang af danskklingende netbutikker [Consumers are still widely cheated by Danish-sounding online shops]. https://forbrugerombudsmanden.dk/nyheder/forbrugerombudsmanden/pressemeddelelser/2025/20251027-forbrugere-snydes-stadig-i-stort-omfang-af-danskklingende-netbutikker
+
+Pensionist.dk. (2026, December 5). AI gør svindelbutikker svære at gennemskue: Tre tegn afslører en falsk webshop før julehandlen [AI makes scam shops hard to see through: Three signs reveal a fake webshop before Christmas shopping]. https://pensionist.dk/forbrug/ai-goer-svindelbutikker-svaere-at-gennemskue-tre-tegn-afsloerer-en-falsk-webshop-foer-julehandlen
