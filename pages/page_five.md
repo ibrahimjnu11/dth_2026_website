@@ -9,7 +9,7 @@ Consumers can also protect themselves. The Danish Consumer Ombudsman advises peo
 
 ## References
 
-https://euronews.com/2024/04/11/danish-celebrities-report-meta-to-police-over-fraudulent-ads	
+Euronews. (2024, April 11). *Danish celebrities report Meta to police over fraudulent ads*. https://euronews.com/2024/04/11/danish-celebrities-report-meta-to-police-over-fraudulent-ads	
 
 Forbrugerombudsmanden. (2025, October 27). Forbrugere snydes stadig i stort omfang af danskklingende netbutikker [Consumers are still widely cheated by Danish-sounding online shops]. https://forbrugerombudsmanden.dk/nyheder/forbrugerombudsmanden/pressemeddelelser/2025/20251027-forbrugere-snydes-stadig-i-stort-omfang-af-danskklingende-netbutikker
 
